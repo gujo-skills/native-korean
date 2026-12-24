@@ -1,0 +1,10 @@
+{
+  "name": "native-korean",
+  "version": "0.1.0",
+  "description": "한국어를 담백한 -습니다체로, 영어를 옮긴 듯한 표현 없이 쓰라고 AI에게 알려 주는 스킬",
+  "author": { "name": "Gujo" },
+  "homepage": "https://github.com/gujo-skills/native-korean",
+  "repository": "https://github.com/gujo-skills/native-korean",
+  "license": "MIT",
+  "keywords": ["korean", "writing", "translation", "ux-writing"]
+}

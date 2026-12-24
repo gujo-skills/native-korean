@@ -1,0 +1,12 @@
+{
+  "name": "gujo-skills",
+  "description": "Gujo가 공개하는 스킬",
+  "owner": { "name": "Gujo" },
+  "plugins": [
+    {
+      "name": "native-korean",
+      "source": "./",
+      "category": "writing"
+    }
+  ]
+}
